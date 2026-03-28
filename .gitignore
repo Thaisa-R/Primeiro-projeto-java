@@ -1,0 +1,18 @@
+# Compilados do Java (Binários)
+*.class
+
+# Pastas de Log e arquivos temporários
+*.log
+tmp/
+
+# Configurações de IDEs (VS Code e IntelliJ)
+.vscode/
+.idea/
+*.iml
+.settings/
+.project/
+.classpath/
+
+# Pasta de saída de compilação comum
+bin/
+target/
